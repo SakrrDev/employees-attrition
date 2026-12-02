@@ -15,3 +15,12 @@ venv/
 # Editor and OS Files
 .vscode/
 .DS_Store
+
+# Generated files
+data/processed/
+models/*.joblib
+
+# Frontend
+web/frontend/node_modules/
+web/frontend/dist/
+web/frontend/.env.local
